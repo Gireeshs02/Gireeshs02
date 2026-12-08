@@ -1,101 +1,40 @@
-<h1 align="center">Hi, I'm Gireesh 👋🏻</h1>
-<h2 align="center"><b>Python Developer | Backend & ML Enthusiast</b></h2>
+### Hi, I'm Gireesh 👋
 
-## 👨‍💻 About Me
-- 🎓 BTech CSE student passionate about **Backend Development** & **Machine Learning**  
-- 🐍 Mainly coding in **Python**, exploring **Django** for web apps  
-- 📊 Interested in **Data Science, AI, and real-world projects**
+**M.Tech CSE Student & Software Developer** working on Machine Learning, NLP, Retrieval-Augmented Generation (RAG), and Python data pipelines.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-gireeshs02.github.io-0F172A?style=flat-square&logo=githubpages&logoColor=white)](https://gireeshs02.github.io/)
 
 ---
 
-## 🛠️ Tech Stack
-### Languages & Frameworks
-<img src="https://skillicons.dev/icons?i=python,django,html,css" />
+### Featured Projects
 
-### Databases
-<img src="https://skillicons.dev/icons?i=mysql,sqlite" />
-
-### Tools & IDEs
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" />
-
-### Data Science & Machine Learning
-*(Libraries: Pandas, NumPy, Matplotlib, Seaborn, scikit-learn, TensorFlow)*
-
+| Project | Stack | Overview |
+| :--- | :--- | :--- |
+| **[adaptive-k-rag](https://github.com/Gireeshs02/adaptive-k-rag)** | `Python` `FAISS` `Sentence-Transformers` `Ollama` `Streamlit` | Similarity-score-gap dynamic retrieval pipeline (k = 3, 5, 10) with an interactive Streamlit app, optimizing context quality and latency for local LLMs on 4 GB VRAM hardware. |
+| **[fake-news-detection-cnn-bilstm](https://github.com/Gireeshs02/fake-news-detection-cnn-bilstm)** | `Python` `TensorFlow` `Scikit-Learn` `GloVe` `Pandas` `NumPy` | End-to-end text classification pipeline comparing TF-IDF + PCA Logistic Regression baselines against a GloVe 300d CNN-BiLSTM architecture. |
+| **[sales-data-analysis](https://github.com/Gireeshs02/sales-data-analysis)** | `Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` | Exploratory retail sales analysis uncovering monthly revenue trends, top-performing cities, peak ad windows, and product bundle patterns. |
+| **[imdb-data-pipeline](https://github.com/Gireeshs02/imdb-data-pipeline)** | `Python` `MySQL` `SQL` `Pandas` | Automated ETL pipeline to extract, transform, and load structured IMDb datasets into MySQL. |
+| **[Gireeshs02.github.io](https://github.com/Gireeshs02/Gireeshs02.github.io)** | `HTML5` `CSS3` `JavaScript` | Personal portfolio website showcasing software projects, technical skills, and contact links. |
 
 ---
 
-## 🚀 Featured Projects
-- **🧩 [First Contributions](https://github.com/gireeshs02/first-contributions)**
+### Tech Stack
 
-  A beginner-friendly repository designed to help newcomers make their first open-source contribution.
-  
-- **🎬 [IMDb Data Pipeline](https://github.com/Gireeshs02/imdb-data-pipeline)**
+* **Languages:**
+  ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+  ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+  ![SQL](https://img.shields.io/badge/SQL-025E8C?style=flat-square&logo=postgresql&logoColor=white)
 
-  An automated ETL pipeline built in **Python** to extract, transform, and load IMDb datasets into **MySQL**.
+* **AI, ML & Retrieval:**
+  ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+  ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+  ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white)
+  ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+  ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
-- **🛒 [Sales Data Analysis](https://github.com/Gireeshs02/sales-data-analysis)**
-
-  A **data analysis project** for retail sales, focusing on insights, trends, and visualizations using Python
-
-- **📊 [PowerBI](https://github.com/Gireeshs02/PowerBI)**
-
-  A collection of **Power BI dashboards** showcasing data visualization and business intelligence skills.
-
-- **🐍 [Python](https://github.com/Gireeshs02/Python)**
-
-  A repository containing **fundamental Python scripts and exercises** for practice and learning.
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gireeshs02&include_all_commits=true&show_icons=true&rank_icon=percentile&theme=tokyonight" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gireeshs02&layout=compact&size_weight=0.5&count_weight=0.5&theme=tokyonight" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gireeshs02&theme=tokyonight" width="49%" />
-</p>
-
----
-
-## 🏆 Github Achievements
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=gireeshs02&theme=tokyonight&no-frame=true&margin-w=15&row=1" />
-</p>
-
----
-
-## 📊 Contribution Graph
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gireeshs02&theme=tokyo-night" />
-</p>
-
----
-
-## 📬 Connect with Me
-
-<p align="center">
-  <a href="mailto:gireeshs0211@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/sathyavedu-gireesh">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/gireeshs02">
-    <img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://gireeshs02.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-00c7b7?style=for-the-badge&logo=google-chrome&logoColor=white" />
-  </a>
-  <a href="https://roadmap.sh/u/sathyavedugireesh">
-    <img src="https://img.shields.io/badge/Roadmap.sh-000000?style=for-the-badge&logo=roadmap.sh&logoColor=white" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=gireeshs02&label=Profile%20Views&color=9370DB&style=for-the-badge" alt="profile views" />
-</p>
+* **Data & Web:**
+  ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+  ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+  ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+  ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+  ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
